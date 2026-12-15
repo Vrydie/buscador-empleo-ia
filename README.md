@@ -62,3 +62,15 @@ Lo usa a diario su autor, [Samuel Vargas](https://github.com/Vrydie). En sus pri
 que no subas datos personales.
 
 Licencia MIT.
+
+## Seguridad (léelo)
+- **El agente navega páginas que cualquiera puede escribir** (ofertas, formularios). Las instrucciones le dicen que ese
+  texto son datos y no órdenes, pero ningún modelo es perfecto. Por eso:
+  - Los permisos (`agy-permisos.json`) solo le dejan **abrir portales de empleo** y **escribir en `datos/postulaciones`**.
+  - **Ojo:** `agy` puede *leer* cualquier archivo del PC aunque no esté en los permisos. Pon en el `.env` **solo** las claves
+    de este sistema (Gmail de empleo con contraseña de aplicación, DeepSeek, Telegram), nunca claves de bancos u otros
+    proyectos. Lo más seguro es correrlo en un **usuario de Windows aparte** que solo tenga este repositorio.
+  - El agente envía postulaciones solo, porque así lo autoriza el dueño. Si prefieres aprobar cada envío, cambia en las
+    instrucciones "postúlate" por "deja todo listo y anótalo como pendiente para que yo lo envíe".
+- **Correos:** un enlace solo se reenvía si venía en el correo, y si el remitente no es un portal conocido el aviso dice
+  "remitente sin verificar". Antes de abrir un enlace de una empresa que no conoces, confirma que es real.

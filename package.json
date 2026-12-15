@@ -1,0 +1,16 @@
+{
+  "name": "buscador-empleo-ia",
+  "private": true,
+  "type": "module",
+  "description": "Busca ofertas, postula con un agente de IA en tu navegador y revisa tu correo de empleo.",
+  "scripts": {
+    "buscar": "node scripts/buscar-ofertas.mjs",
+    "correo:prueba": "node scripts/correo-empleo.mjs --seco",
+    "noche": "node scripts/revision-nocturna.mjs"
+  },
+  "dependencies": {
+    "imapflow": "^2.12.2",
+    "mailparser": "^3.15.4",
+    "playwright-core": "^1.65.2"
+  }
+}

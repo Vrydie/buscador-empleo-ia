@@ -1,0 +1,11 @@
+.env
+node_modules/
+datos/correo-procesados.json
+datos/perfil/*
+!datos/perfil/*.ejemplo.md
+datos/hojas-de-vida/*
+!datos/hojas-de-vida/LEEME.md
+datos/postulaciones/*
+!datos/postulaciones/registro.md
+*.log
+ultima-postulacion.txt
